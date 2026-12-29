@@ -1,6 +1,6 @@
 # Third-party notices
 
-`Tarkov-Atlas.html` contains the work of other people. This file lists what is inside, where it comes from and under which terms. Checked on December 24, 2026.
+`Tarkov-Atlas.html` contains the work of other people. This file lists what is inside, where it comes from and under which terms. Checked on December 29, 2026.
 
 Tarkov Atlas is a fan project. It is not affiliated with or endorsed by Battlestate Games. "Escape from Tarkov" and its names belong to Battlestate Games.
 
@@ -23,7 +23,8 @@ Changes made for the atlas: missing floors and outlines were added, outdated min
 
 | What | License | Source |
 |---|---|---|
-| Quests, goals, items, hideout, traders, extracts: names in English and Russian, numbers, coordinates | The site code is MIT. No separate license is stated for the data | https://tarkov.dev, https://json.tarkov.dev |
+| Quests, goals, items, hideout, traders, extracts: names in Russian, numbers, coordinates | The site code is MIT. No separate license is stated for the data | https://tarkov.dev, https://json.tarkov.dev |
+| Kord Breach documents: 379 places and their hints. Positions were fitted to the maps of the atlas, names were translated into Russian | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), as recorded when the data was taken on October 11, 2026 | KalleLeskinen and the KordMap community, https://github.com/KalleLeskinen/KordMap, https://kordmap.wiki |
 | Positions of story goals | CC0 1.0 (the file `api/firstparty/story-marks.json`) | Szepiz, https://github.com/szepiz/tarkov-quest-data |
 | Order of the story chapters | Only the order is used | https://tarkovtracker.org |
 | Facts for the guides and keys | CC BY-NC-SA, as the wiki states | Escape from Tarkov Wiki contributors, https://escapefromtarkov.fandom.com |
@@ -37,7 +38,11 @@ No license that allows copying was found for these pictures. They are listed her
 
 **453 small game pictures**: 411 item icons, 26 hideout station icons and 16 portraits of traders. They are game art of Battlestate Games, taken through https://tarkov.dev.
 
-**Photos of seven places are not inside the atlas.** The goals link to the pages of their authors: https://ytyler.tistory.com/431, https://ytyler.tistory.com/602 and https://tarkov.help/en/quest/peaceful-atom.
+**Small icons of eight kinds of Kord Breach documents** are game art of Battlestate Games.
+
+**Photos of seven quest places are inside the atlas**: five by Ytyler (https://ytyler.tistory.com/431, https://ytyler.tistory.com/602) and two from https://tarkov.help/en/quest/peaceful-atom.
+
+**Small previews of 25 document places are inside the atlas**: from KordMap, the Escape from Tarkov Wiki and https://tarkovdocsmap.com. The other photos of documents are not inside, they are loaded from https://kordmap.wiki and the wiki when a card is opened.
 
 **Outlines of floors that were traced from other maps** (drawn as lines, the original pictures are not inside):
 
