@@ -8,9 +8,9 @@ An offline atlas for the game **Escape from Tarkov** in one HTML file: maps with
 
 ## Download
 
-**[Download Tarkov-Atlas.html](https://github.com/loollolka/Tarkov-Atlas/releases/latest/download/Tarkov-Atlas.html)** (6.4 MB, needs only a current browser)
+**[Download Tarkov-Atlas.html](https://github.com/loollolka/Tarkov-Atlas/blob/main/Tarkov-Atlas.html)** (6.1 MB, needs only a current browser)
 
-1. Put the file in any folder. There is nothing to install.
+1. On the file page, click **Download raw file** (down arrow) and save the HTML in any folder. There is nothing to install.
 2. Open the file in a browser. Photos and external links require internet access.
 3. To update, replace the file with the new one: same name, same folder. Your marks stay.
 4. To remove it, delete the file.
