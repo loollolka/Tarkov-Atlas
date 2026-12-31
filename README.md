@@ -11,7 +11,7 @@ An offline atlas for the game **Escape from Tarkov** in one HTML file: maps with
 **[Download Tarkov-Atlas.html](https://github.com/loollolka/Tarkov-Atlas/releases/latest/download/Tarkov-Atlas.html)** (6.4 MB, needs only a current browser)
 
 1. Put the file in any folder. There is nothing to install.
-2. Open the file in a browser. UNTAR maps and external links require internet access.
+2. Open the file in a browser. Photos and external links require internet access.
 3. To update, replace the file with the new one: same name, same folder. Your marks stay.
 4. To remove it, delete the file.
 
@@ -31,7 +31,7 @@ The SHA-256 of the file is in the release notes.
 - **Atlas**: 13 maps with floors. Choose up to 20 quests and only their goals appear, each quest in its own color. There are 244 quests with places and 10 story chapters, 869 markers in total. A click on a goal shows where exactly to look.
 - **Quest cards**: a short guide, the keys and items to bring, links to full guides. Goals can be marked as done.
 - **Extracts and transits** for PMC, Scav or both, with their conditions: key, money, item, flare.
-- **UNTAR Control** includes 251 entries with map and document filters. Exact locations open online on the source maps.
+- **UNTAR Control** includes 251 entries with map and document filters. Approximate positions and floor selection work offline. GPS and UN indicate a required navigator and neutral UNTAR status respectively. There are 40 seasonal PMC exit notes.
 - **Quest tree**: 506 quests of 11 traders. For each one: what has to be done first, what it unlocks, the level and loyalty for the whole chain, Kappa.
 - **Hideout**: 26 modules, what every level needs and what is left to collect.
 - **Quests**: the items to hand over, filtered by your level, traders and loyalty. The needs of the hideout and the story can be added.

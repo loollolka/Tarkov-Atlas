@@ -74,3 +74,5 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 ## UNTAR Control update · 2026-12-31
 
 Season 2 location names, key requirements and categories come from [TarkovDocsMap contributors](https://tarkovdocsmap.com/maps). Their maps and photos remain on the original site. KordMap document locations and previews were removed. Task and exit changes use [tarkov.dev](https://json.tarkov.dev/regular/tasks). Seasonal rules follow [BSG](https://steamcommunity.com/app/3932890/announcements/) and the task overview follows [Games.gg](https://games.gg/escape-from-tarkov/guides/escape-from-tarkov-untar-control-tasks-order-locations-rewards/).
+
+The 251 approximate UNTAR markers use manual landmark alignment and local coordinate transforms. Location photos load from TarkovDocsMap when opened, with contributor names where supplied. Seasonal extract coordinates and rule notes reference [VBS Raid Kit](https://vbs-raid-kit.pages.dev/spawns?map=woods&view=extracts) and [Games.gg](https://games.gg/escape-from-tarkov/guides/all-new-extracts-in-escape-from-tarkov-season-2/). Reports remain subject to change.
